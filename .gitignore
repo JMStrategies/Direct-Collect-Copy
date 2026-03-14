@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE/tool files
+.ropeproject/
+.claude/
+
+# All image files
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Audio files
+*.mp3
+
+# Office/report files
+*.xlsx
+
+# Windows shortcuts
+*.lnk
+
+# Archive files
+*.zip
+
+# Config files with secrets
+config_data/OCA.toml
+config_data/encryption_key.txt
+config_data/users.csv
+TestData/OCA.toml
+
+# Files with credentials
+Tuist Login.txt
+
+# Large data files
+config_data/*.csv
+config_data/*.parquet
+config_data/Master Donor/
+
+# Processed/output data
+save_data/
+scans/
+BACKUP/
+Gift_IDs/
+
+# Root-level CSV data files
+*.csv
+
+# Log files
+log.txt
+
+# Whitelist non-secret config/data
+!config_data/donation_prompts.toml
+!config_data/PARISH/
+!batchData.csv

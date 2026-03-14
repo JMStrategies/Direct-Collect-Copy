@@ -1,0 +1,24 @@
+Arelis Deposit Steps:
+
+1. Set for deposit by: 3) 8. Select the batches and set the date for today.
+2. Audit the Batches for issues by: 12. 
+3. Record the issues and put them in a notes file, for items that need to be removed,
+   also include the unique item number in the notes.
+4. Correct the issues by going to that record and fixing the problem. 
+5. Review the notes by: 13. 
+6. Remove the physical batch cards and checks that need to be remove (for example, post-dated checks) 
+7. Delete the records that need to be removed by: 7. (you need to be logged into my account)
+8. Pull aside all the check batches
+9. Label all the check batches with ammount and number of records by: 5.
+10. Deposit all checks into Truist.
+11. Save the truist deposit report as "OCA Bank Deposit Report MM-DD-YYYY" 
+12. Create the daily summary report by: 4) 6.
+13. Compare the daily summary report with the bank report and ensure they match.
+14. Create all remaining data files and reports by: 4) 1, 2, 3, 4, 5.
+15. Prepare batches for upload by: 3) 10. select the batches to upload.
+16. Copy all reports from W:\OCA Processing\save_data\JOSH to X:\CFOCF\~Batch Files 2024
+17. Create email using last email sent, and attach "Daily Summary report"
+18. Copy images of batches you deposited from W:\OCA Processing\scans\upload to X:\CFOCF\Batch Images 2024 Appeal 
+
+Done :)
+ 

@@ -1,0 +1,267 @@
+2
+01
+St. Francis of Assisi, Apopka
+2
+02
+St. Catherine of Siena, Kissimmee
+3
+03
+St. Thomas Aquinas, Bartow
+1
+04
+St. Theresa, Belleview
+1
+05
+St. Lawrence, Bushnell
+2
+06
+Holy Family, Orlando
+1
+07
+St. Jude, Ocala
+1
+08
+Immaculate Heart of Mary, Candler
+2
+09
+St. Augustine, Casselberry
+1
+10
+St. Hubert of the Forest, Astor
+1
+11
+Blessed Sacrament, Clermont
+4
+12
+Church of Our Saviour, Cocoa Beach
+3
+13
+St. Faustina, Clermont
+2
+14
+Corpus Christi, Celebration
+2
+15
+St. Maximilian Kolbe, Avalon Park
+2
+16
+St. Frances Xavier Cabrini
+5
+17
+Our Lady of Lourdes, Daytona Beach
+5
+18
+Basilica of St. Paul, Daytona Beach
+5
+19
+St. Ann, DeBary
+5
+20
+St. Peter, DeLand
+5
+21
+Our Lady of the Lakes, Deltona
+1
+22
+St. John the Baptist, Dunnellon
+5
+23
+San Jose Mission, DeLand
+5
+24
+St. Clare, Deltona
+5
+25
+St. Gerard, Edgewater
+4
+26
+Ascension Catholic Community, Melbourne
+1
+27
+St. Mary of the Lakes, Eustis
+3
+28
+St. John Neumann, Lakeland
+2
+29
+Sts. Peter and Paul, Winter Park
+1
+30
+Santo Toribio Romo, Mascotte
+3
+32
+St. Ann, Haines City
+2
+33
+Holy Redeemer, Kissimmee
+3
+34
+St. Joseph, Lakeland
+3
+35
+Church of the Resurrection, Lakeland
+3
+36
+St. Anthony, Lakeland
+2
+39
+Church of the Nativity, Longwood
+1
+40
+St. Timothy, Lady Lake
+3
+41
+Holy Spirit, Lake Wales
+1
+44
+St. Paul, Leesburg
+2
+45
+St. Philip Phan Van Minh
+2
+46
+Annunciation Catholic Church, Longwood
+2
+47
+St. Mary Magdalen, Altamonte Springs
+4
+48
+Our Lady of Lourdes, Melbourne
+4
+49
+Divine Mercy, Merritt Island
+4
+50
+Holy Spirit, Mims
+1
+51
+St. Patrick, Mount Dora
+4
+52
+Immaculate Conception, Melbourne Beach
+1
+53
+St. Joseph of the Forest Mission
+5
+54
+Our Lady Star of the Sea, New Smyrna Beach
+5
+55
+Sacred Heart, New Smyrna Beach
+1
+56
+Our Lady of the Springs, Ocala
+1
+57
+Blessed Trinity, Ocala
+2
+58
+St. Isaac Jogues, Orlando
+2
+59
+St. Andrew, Orlando
+2
+60
+Blessed Trinity, Orlando
+2
+61
+St. Charles Borromeo, Orlando
+2
+62
+Good Shepherd, Orlando
+2
+63
+St. James Cathedral, Orlando
+2
+64
+St. John Vianney, Orlando
+1
+65
+Christ The King Mission, Citra
+1
+67
+Queen of Peace, Ocala
+2
+68
+Holy Cross, Orlando
+5
+69
+St. Brendan, Ormond Beach
+5
+70
+Prince of Peace, Ormond Beach
+4
+71
+St. Joseph, Palm Bay
+5
+72
+Church of the Epiphany, Port Orange
+4
+73
+Our Lady of Grace, Palm Bay
+5
+74
+Our Lady of Hope, Port Orange
+4
+75
+St. Luke, Barefoot Bay
+4
+76
+St. Mary, Rockledge
+3
+77
+St. Rose of Lima, Poinciana
+2
+78
+St. Thomas Aquinas, St. Cloud
+2
+79
+All Souls, Sanford
+4
+80
+Holy Name of Jesus, Indialantic
+2
+82
+Most Precious Blood, Oviedo
+4
+83
+Blessed Sacrament, Cocoa
+1
+84
+St. Mark the Evangelist, Summerfield
+4
+87
+St. John the Evangelist, Viera
+4
+88
+St. Teresa, Titusville
+1
+89
+St. Vincent de Paul, Bushnell
+2
+90
+St. Stephen, Winter Springs
+2
+91
+St. Joseph, Orlando
+1
+92
+San Pedro de Jesus Maldonado, Wildwood
+3
+94
+St. Matthew, Winter Haven
+2
+95
+Resurrection, Winter Garden
+3
+96
+St. Joseph, Winter Haven
+2
+97
+St. Margaret Mary, Winter Park
+3
+98
+St. Elizabeth Ann Seton, Bartow
+3
+145
+Centro Guadalupano Mission, Wahneta

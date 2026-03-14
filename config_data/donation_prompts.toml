@@ -1,0 +1,320 @@
+# Prompts section contains all the prompt templates
+[prompts]
+
+payment_a_side_prompt = """Please extract the following information from this donation form:
+- donor_id::VALUE
+- donor_name::VALUE
+- street_address::VALUE
+- city::VALUE
+- state::VALUE
+- zip::VALUE
+- amount_paid::VALUE (use amount_enclosed if amount_paid is blank)
+- date_paid::VALUE
+- check_number::VALUE
+
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., donor_id::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+
+Example of expected response format:
+donor_id::12345
+donor_name::John Smith
+street_address::123 Main St
+city::Anytown
+state::CA
+zip::90210
+amount_paid::100.00
+date_paid::01/01/2023
+check_number::4567"""
+
+capital_a_side_prompt = """Please extract the following information from this donation form:
+- frequency::VALUE (use M for monthly, Q for quarterly, S for semi-annually, A for annually)
+- donor_id::VALUE (above the name and address of the donor)
+- duration::VALUE (in years: 1, 2, or 3)
+- total_gift::VALUE
+- initial_payment::VALUE
+- remainder::VALUE
+- starting_date::VALUE (month/year)
+- email::VALUE
+- donor_name_and_address::VALUE
+
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., email::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+
+Example of expected response format:
+frequency::M
+donor_id::12345
+duration::3
+total_gift::5000.00
+initial_payment::500.00
+remainder::4500.00
+starting_date::06/2023
+email::donor@example.com
+donor_name_and_address::E Root 1235 Main St Orlando FL 38282-1234"""
+
+check_a_side_prompt = """Please extract the following information from this check:
+- donor_name_and_address::VALUE
+- check_amount::VALUE
+- check_date::VALUE in mm/dd/yy format we are in 2025 so if in doubt of the year use 2025 or later
+- check_number::VALUE
+
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., check_number::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+7. donor_name_address should be a single string
+
+Example of expected response format:
+donor_name_and_address::E Root 1234 Main Street Orlando FL 32826
+check_amount::250.00
+check_date::01/01/25
+check_number::1234"""
+
+oca_a_side_donation_prompt = """Please extract the following information from this church donation form:
+- package_code::VALUE (located right above the bar code to the left of the first -)
+- donor_id::VALUE (located right above the bar code and afer the package code which 3 or 4 characters followed by a - e.g. PCB-2-97-000570 would be 2-97-000579)
+- donor_name_and_address::VALUE
+- new_address::VALUE
+- new_city::VALUE
+- new_state::VALUE
+- new_zip::VALUE
+- preferred_language::VALUE
+- total_number_payments::VALUE (should be a number: 1, 3, 6, or 10)
+- total_pledge::VALUE
+- initial_payment::VALUE
+- email::VALUE
+- phone::VALUE
+- new_parish::VALUE
+
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., email::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+
+Example of expected response format:
+package_code::PCB
+donor_id::2-97-000570
+donor_name_and_address: E Root 12345 Main St. Orlando FL 32825
+new_address::456 Church Lane
+new_city::Faithville
+new_state::TX
+new_zip::75001
+preferred_language::English
+total_number_payments::3
+total_pledge::1200.00
+initial_payment::400.00
+email::faithful@example.com
+phone::555-123-4567
+new_parish::St. Mary's"""
+
+capital_campaign_b_side_donation_prompt = """Please extract the following information from this church donation form:
+- phone::VALUE
+- email::VALUE
+- credit_card_number::VALUE
+- exp_date::VALUE
+
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., email::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+
+Example of expected response format:
+phone::(407) 925-7076
+email::eric@hotmail.com
+credit_card_number::4111 1111 1111 1111
+exp_date::01/26"""
+
+oca_b_side_donation_prompt = """Please extract the following information from this church donation form:
+- phone::VALUE
+- email::VALUE
+- credit_card_number::VALUE
+- exp_date::VALUE
+
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., email::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+
+Example of expected response format:
+phone::(407) 925-7076
+email::eric@hotmail.com
+credit_card_number::4111 1111 1111 1111
+exp_date::01/26"""
+
+payment_capital_campaign_prompt = """Please extract the following information from this donation form:
+- donor_id::VALUE
+- name and address information::VALUE
+- gift_id::VALUE (format: 00001-XXX-XXXXXXXXXX)
+- total_gift::VALUE
+- amount_paid::VALUE from the (Amt. Paid field)
+- balance::VALUE
+- payment_date::VALUE (mm-dd-yy)
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., email::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+Example of expected response format:
+donor_id::2014-11225
+name and address information::E Root 1234 Main St Orlando FL 32821
+gift_id::00001-545-0123456789
+total_gift::20.00
+amount_paid::20.00
+balance::20.00
+payment_date::12/25/24"""
+
+oca_cc_upper_prompt = """Please extract the following information from this donation form:
+- package_code::VALUE (located right above the bar code to the left of the first -)
+- donor_id::VALUE (located right above the bar code and afer the package code which 3 or 4 characters followed by a - e.g. PCB-2-97-000570 would be 2-97-000579)
+- credit_card_number::VALUE please double check 1 digits
+- total_pledge::VALUE
+- first_payment::VALUE
+- total_number_of_payments::VALUE as an integer 3, 6, 10 etc.
+- first_name::VALUE
+- last_name::VALUE
+- street_address::VALUE
+- city::VALUE
+- state::VALUE just the abbreviation of the state MO, FL, NV etc...
+- zip::VALUE
+- phone::VALUE
+- email::VALUE
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., total_donation::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+Example of expected response format:
+package_code::PCB
+donor_id::2-97-000570
+credit_card_number::4111 1111 1111 1111
+total_pledge::2500.00
+first_payment::250.00
+total_number_of_payments::10
+first_name::Eric
+last_name::Root
+street_address::123 Main Street
+city::Orlando
+state::FL
+zip::32811
+phone::816-279-9119
+email::eroot@hotmail.com"""
+
+oca_cc_lower_prompt = """Please extract the following information from this donation form:
+- exp_date::VALUE
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., total_donation::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+Example of expected response format:
+exp_date::04/28"""
+
+misc_form_prompt = """Please extract the following information from this donation form:
+- package_code::VALUE (located right above the bar code to the left of the first -)
+- donor_id::VALUE (located right above the bar code and afer the package code which 3 or 4 characters followed by a - e.g. PCB-2-97-000570 would be 2-97-000579)
+- title::VALUE (Only return the first if there are multiple)
+- first_name::VALUE (Only return the first name if there are multiple)
+- last_name::VALUE (Only return the last name if there are multiple)
+- street_address::VALUE
+- city::VALUE
+- state::VALUE use the abbreviation such as MO, FL, NV
+- zip::VALUE
+- phone::VALUE
+- email::VALUE
+- preferred_language::VALUE please use Spanish, English not the spanish versions of language
+- total_number_of_payments::VALUE this should be the numeric value 1, 3, 6, 10, etc...
+- gift_id::VALUE (format: 00001-XXX-XXXXXXXXXX)
+- total_pledge::VALUE
+- first_payment::VALUE
+- balance_due::VALUE
+
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., email::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+
+Example of expected response format:
+package_code::PCB
+donor_id::2014-11225
+title::Mr.
+first_name::Thomas
+last_name::Steffler
+street_address::VALUE
+city::Orlando
+state::FL
+zip::32822
+phone::123-123-9987
+email::eroot@hotmail.com
+preferred_language::English
+total_number_of_payments::3
+gift_id::00001-545-0123456789 (format: 00001-XXX-XXXXXXXXXX)
+total_pledge::366.00
+first_payment::20.00
+balance_due::346.00"""
+
+
+cc_donor_info_prompt = """Please extract the following information from this donation form:
+- package_code::VALUE (located right above the bar code to the left of the first -)
+- donor_id::VALUE (located right above the bar code and afer the package code which 3 or 4 characters followed by a - e.g. PCB-2-97-000570 would be 2-97-000579)
+- total_pledge::VALUE
+- first_payment::VALUE
+- total_number_of_payments::VALUE as an integer 3, 6, 10 etc.
+- first_name::VALUE
+- last_name::VALUE
+- street_address::VALUE
+- city::VALUE
+- state::VALUE just the abbreviation of the state MO, FL, NV etc...
+- zip::VALUE
+- email::VALUE
+- phone::VALUE
+Format your response in a structured, machine-readable format:
+1. Include ONLY the extracted fields with their values
+2. Use EXACTLY the field names listed above
+3. Separate each field name and value with ::
+4. Leave the value empty if information is not found (e.g., total_donation::)
+5. Put each field on a new line
+6. Do not include any additional explanations or information
+Example of expected response format:
+package_code::PCB
+donor_id::2-97-000570
+total_pledge::2500.00
+first_payment::250.00
+total_number_of_payments::10
+first_name::Eric
+last_name::Root
+street_address::123 Main Street
+city::Orlando
+state::FL
+zip::32811
+email::eroot@hotmail.com
+phone::816-279-9118"""
